@@ -1,0 +1,192 @@
+{
+  "old_prompt": "0–3 秒石渠配木轴声，3–8 秒轮叶局部静音，8–15 秒展示水车全景保留同步原声。前段不揭晓，全片无字，保留场地原貌。",
+  "request": {
+    "concept_id": "C01",
+    "concept_revision": 2,
+    "brief_ver": "b1",
+    "asset_ver": "a1",
+    "approval_ref": {
+      "id": "review_C01",
+      "reviewer": "B",
+      "state": "locked",
+      "project_id": "PC01",
+      "concept_id": "C01",
+      "concept_revision": 2,
+      "brief_ver": "b1",
+      "asset_ver": "a1",
+      "constraints": {
+        "real": "不得补画场地或添加新建筑"
+      },
+      "cover_text": "",
+      "approved_cover_text": [],
+      "reveal": {
+        "event": "reveal_waterwheel",
+        "at_ms": 8000,
+        "terms": [
+          "水车"
+        ]
+      },
+      "snapshot_sha256": "47bb9ec839d4dc08dcd1ff3e5880aa4b6635baeff16444755b427af07ff47763"
+    },
+    "duration_ms": 15000,
+    "scenes": [
+      {
+        "scene_id": "s01",
+        "start_ms": 0,
+        "end_ms": 3000,
+        "asset_id": "V01",
+        "audio": "A01",
+        "event": "listen",
+        "preserve_geometry": true,
+        "viewer_intent": "先听节奏，寻找声源",
+        "camera_intent": "fixed",
+        "transition": "cut",
+        "constraint_ids": [
+          "real"
+        ],
+        "allowed_text": ""
+      },
+      {
+        "scene_id": "s02",
+        "start_ms": 3000,
+        "end_ms": 8000,
+        "asset_id": "V02",
+        "audio": "silent",
+        "event": "clue",
+        "preserve_geometry": true,
+        "viewer_intent": "观察线索",
+        "camera_intent": "push",
+        "transition": "cut",
+        "constraint_ids": [
+          "real"
+        ],
+        "allowed_text": ""
+      },
+      {
+        "scene_id": "s03",
+        "start_ms": 8000,
+        "end_ms": 15000,
+        "asset_id": "V03",
+        "audio": "source_sync",
+        "event": "reveal_waterwheel",
+        "preserve_geometry": true,
+        "viewer_intent": "对上开场节奏",
+        "camera_intent": "fixed",
+        "transition": "end",
+        "constraint_ids": [
+          "real"
+        ],
+        "allowed_text": ""
+      }
+    ],
+    "asset_manifest": [
+      {
+        "asset_id": "V01",
+        "type": "video",
+        "project_id": "PC01",
+        "asset_ver": "a1",
+        "version": "v1",
+        "authorized": true,
+        "source": "project",
+        "expires_at": "2099-01-01T00:00:00Z",
+        "allowed_uses": [
+          "reference",
+          "output"
+        ],
+        "summary": "石渠局部水流",
+        "duration_ms": 3000,
+        "format": "mp4",
+        "has_audio": false
+      },
+      {
+        "asset_id": "A01",
+        "type": "audio",
+        "project_id": "PC01",
+        "asset_ver": "a1",
+        "version": "v1",
+        "authorized": true,
+        "source": "project",
+        "expires_at": "2099-01-01T00:00:00Z",
+        "allowed_uses": [
+          "reference",
+          "output",
+          "soundtrack"
+        ],
+        "summary": "已授权木轴声",
+        "duration_ms": 3000,
+        "format": "wav",
+        "has_audio": false
+      },
+      {
+        "asset_id": "V02",
+        "type": "video",
+        "project_id": "PC01",
+        "asset_ver": "a1",
+        "version": "v1",
+        "authorized": true,
+        "source": "project",
+        "expires_at": "2099-01-01T00:00:00Z",
+        "allowed_uses": [
+          "reference",
+          "output"
+        ],
+        "summary": "轮叶局部入水",
+        "duration_ms": 5000,
+        "format": "mp4",
+        "has_audio": false
+      },
+      {
+        "asset_id": "V03",
+        "type": "video",
+        "project_id": "PC01",
+        "asset_ver": "a1",
+        "version": "v1",
+        "authorized": true,
+        "source": "project",
+        "expires_at": "2099-01-01T00:00:00Z",
+        "allowed_uses": [
+          "reference",
+          "output",
+          "source_sync"
+        ],
+        "summary": "水车全貌，轮叶入水",
+        "duration_ms": 7000,
+        "format": "mp4",
+        "has_audio": true
+      }
+    ],
+    "approved_fact_refs": {
+      "listen": {
+        "asset_id": "V01",
+        "scene_id": "s01",
+        "description": "石渠局部水流",
+        "captions": [],
+        "approved": true,
+        "constraint_ids": [
+          "real"
+        ]
+      },
+      "clue": {
+        "asset_id": "V02",
+        "scene_id": "s02",
+        "description": "轮叶局部入水",
+        "captions": [],
+        "approved": true,
+        "constraint_ids": [
+          "real"
+        ]
+      },
+      "reveal_waterwheel": {
+        "asset_id": "V03",
+        "scene_id": "s03",
+        "description": "水车全貌，轮叶入水",
+        "captions": [],
+        "approved": true,
+        "constraint_ids": [
+          "real"
+        ]
+      }
+    },
+    "capability_profile": null
+  }
+}
