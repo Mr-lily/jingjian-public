@@ -59,4 +59,4 @@ python -X utf8 -B -m unittest discover -v
 
 ## 源码与第三方说明
 
-本仓库公开当前可运行源码，暂不提供项目级开源许可证或额外许可。提示词编排参考了第三方文档的设计原则，并未打包或执行该 Skill；相应的固定版本和 MIT 许可全文见[第三方说明](THIRD_PARTY_NOTICES.md)。这份 MIT 声明不适用于景鉴的其他代码。
+本仓库公开当前可运行源码，有权授权的原创部分采用 [MITNC 1.1](LICENSE)，适用范围和例外见 [LICENSE-SCOPE.md](LICENSE-SCOPE.md)。提示词编排参考了第三方文档的设计原则，并未打包或执行该 Skill；相应的固定版本和 MIT 许可全文见[第三方说明](THIRD_PARTY_NOTICES.md)。这份 MIT 声明不适用于景鉴的其他代码。
